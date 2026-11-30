@@ -25,7 +25,7 @@ your_project/
     └── story.html
 
 ## TO DO
-- add image gallery/slideshow to bts page
+- add image gallery/slideshow to bts page and story page
 
 
 
