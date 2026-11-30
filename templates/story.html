@@ -4,9 +4,11 @@
 
 {% block styles %}
 <link rel="stylesheet" href="{{ url_for('static', filename='story_style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='gallery_style.css') }}">
 {% endblock %}
- 
+
 {% block content %}
+
         <section class="container">
             <!-- HERO SECTION -->
             <section class="hero">
@@ -23,7 +25,7 @@
             </section>
         <!-- PHOTOGRAPH -->
         <section class="image">
-            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=2000&q=90" alt="The GOOD LIFE student team">
+            <img src="{{ url_for('static', filename='Stills/DSCF3409.jpg') }}" alt="actor standing still and confetti in air">
         </section>
         <!-- SYNOPSIS -->
          <section class="synopsis">
@@ -79,24 +81,27 @@
             <span>The same GOOD LIFE.</span>
         </h2> 
     </section>
+    <!-- GALLERY -->
+     <section class="titles">
+        <div class="tagline">
+            <span class="tag-line"></span>
+            GALLERY
+        </div>
+        <h2>Some journeys bring us home.</h2>
+    </section>
     <section class="gallery">
-            <section class="gallery-intro">
-                <section class="label"><span class="marker"></span><span class="kicker">Gallery</span></section>
-                <h2>Lorem ipsum dolor sit amet</h2>
-            </section>
-            <section class="stills">
-                <figure class="still">
-                    <img src="{{url_for('static', filename='img.webp')}}" alt="Film still 1">
-                    <figcaption><span class="caption">Lorem ipsum dolor</span><span class="frame">01</span></figcaption>
-                </figure>
-                <figure class="still tall">
-                    <img src="{{url_for('static', filename='img.webp')}}" alt="Film still 2">
-                    <figcaption><span class="caption">Consectetur elit</span><span class="frame">02</span></figcaption>
-                </figure>
-                <figure class="still">
-                    <img src="{{url_for('static', filename='img.webp')}}" alt="Film still 3">
-                    <figcaption><span class="caption">Sed do eiusmod</span><span class="frame">03</span></figcaption>
-                </figure>
+            <section class="slideshow" aria-label="Photo slideshow">
+                <button class="side-preview prev" id="prevPreview" aria-label="Go to previous slide"><img alt=""></button>
+                <div class="main-slide" id="mainSlide">
+                    <img id="heroImage" alt="Aerial view of a tropical island" />
+                    <div class="shade"></div>
+                    <div class="caption"><small id="eyebrow">Discover the islands</small><h2 id="slideTitle">Hidden blue paradise</h2></div>
+                    <button class="arrow prev" id="prevBtn" aria-label="Previous slide">&#8249;</button>
+                    <button class="arrow next" id="nextBtn" aria-label="Next slide">&#8250;</button>
+                    <div class="dots" id="dots" aria-label="Choose slide"></div>
+                </div>
+                <button class="side-preview next" id="nextPreview" aria-label="Go to next slide"><img alt=""></button>
             </section>
     </section>
+<script src="{{ url_for('static', filename='script/gallery_script.js') }}" ></script>
 {% endblock %}

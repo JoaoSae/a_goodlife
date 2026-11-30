@@ -4,6 +4,7 @@
 
 {% block styles %}
 <link rel="stylesheet" href="{{ url_for('static', filename='bts_style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='gallery_style.css') }}">
 {% endblock %}
 
 {% block content %}
@@ -21,7 +22,7 @@
     </section>
     <!-- PHOTOGRAPH -->
     <section class="image">
-        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=2000&q=90" alt="The GOOD LIFE student team">
+        <img src="{{ url_for('static', filename='Stills/DSCF3143.jpg') }}" alt="Actor facing towards mirror">
     </section>
     <div class="main">
             <div class="label">
@@ -46,8 +47,26 @@
         </div>
       </div>
     </div>
+    <!-- GALLERY -->
+     <section class="titles">
+        <div class="label">
+                GALLERY
+            </div>
+            <h2>Making the ordinary cinematic.</h2>
+    </section>
     <section class="gallery">
-        
+            <section class="slideshow" aria-label="Photo slideshow">
+                <button class="side-preview prev" id="prevPreview" aria-label="Go to previous slide"><img alt=""></button>
+                <div class="main-slide" id="mainSlide">
+                    <img id="heroImage" alt="Aerial view of a tropical island" />
+                    <div class="shade"></div>
+                    <div class="caption"><small id="eyebrow">Discover the islands</small><h2 id="slideTitle">Hidden blue paradise</h2></div>
+                    <button class="arrow prev" id="prevBtn" aria-label="Previous slide">&#8249;</button>
+                    <button class="arrow next" id="nextBtn" aria-label="Next slide">&#8250;</button>
+                    <div class="dots" id="dots" aria-label="Choose slide"></div>
+                </div>
+                <button class="side-preview next" id="nextPreview" aria-label="Go to next slide"><img alt=""></button>
+            </section>
     </section>
 <!-- CLOSING BANNER -->
     <section class="message">
@@ -59,4 +78,5 @@
             <span>The same GOOD LIFE.</span>
         </h2>
     </section>
+<script src="{{ url_for('static', filename='script/gallery_script.js') }}" ></script>
 {% endblock %}

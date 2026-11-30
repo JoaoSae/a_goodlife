@@ -1,18 +1,24 @@
 .epk{
     margin: 2px auto;
-    width: 95%;
+    width: 100%;
     height: 100vh;
     /* border: 2px solid black; */
-    background-image: url(images/Ref\ Image\ 3.jpeg);
-    background-size: cover;
-    border-radius: 5%;
+    background-image: url(Stills/DSCF2997.jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    /* border-radius: 5%; */
     background-position:center;
 
-    /* button{
+    button{
         position:absolute;
-        top: 50%;
+        top: 100%;
         right: 5%;
-    } */
+        padding: 2%;
+        background-color: #113344;
+        color: #ddd;
+        border-radius: 10px;
+        border: none;
+    }
 }
 .hero {
     padding: 2%;
@@ -67,7 +73,7 @@
     align-items: center;
     text-align: center;
     padding: 65px 20px;
-    margin-bottom: 10px;
+    margin-bottom: 2px;
     /* width: 100vw; */
 }
 
@@ -105,22 +111,8 @@
         line-height: 1.5;
     }
 }
-@media print{
-    .site-header {
-        display: none;
-    }
-    nav{
-        display: none;
-    }
-    footer, .accessibility, .epk{
-        display: none;
-    }
-    img{
-        /* display: none; */
-    }
-}
 
-/* test modal */
+/* modal */
 .modal {
     display: none;
     position: fixed;
@@ -129,6 +121,7 @@
     justify-content: center;
     align-items: center;
     padding: 15px;
+    border: 2px solid black;
 }
 
 .modal-content {
@@ -157,8 +150,8 @@ input {
 }
 
 .submit-btn {
-    width: 100%;
-    margin-top: 12px;
+    width: 50%;
+    margin-top: 10px;
 }
 
 .toggle {

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% block title %}A Good Life{% endblock %}</title>
     <link rel="stylesheet" href="{{url_for('static', filename='index_style.css') }}">
+    <link rel="stylesheet" href="{{url_for('static', filename='gallery_style.css') }}">
     {% block styles %}{% endblock %}
 </head>
 <body>
@@ -35,7 +36,7 @@
 
     <main>
         {% block content %}
-        <section class="hero" aria-labelledby="film-title">
+        <!-- <section class="hero" aria-labelledby="film-title">
             <div class="hero-image">
                 <p class="eyebrow hero-label">A story about finding what truly matters</p>
                 <h1 id="film-title">A<br>GOOD<br>LIFE</h1>
@@ -45,8 +46,15 @@
                 <p>Sometimes, the life you're looking<br class="desktop-break"> for is the one you already have.</p>
                 <div class="hero-meta"><span>Dreams / connections / second chances</span><span>Explore the film &darr;</span><span>An independent film</span></div>
             </div>
-        </section>
+        </section> -->
 
+        <!-- teaser -->
+        <section class="teaser">
+            <video autoplay muted loop id="teaser">
+                <source src="{{url_for('static', filename='images/AGoodLife_Teaser.mp4') }}" type="video/mp4">
+            </video>
+            <!-- <video src="{{url_for('static', filename='images/AGoodLife_Teaser.mp4') }}" autoplay loop></video> -->
+        </section>
         <section class="introduction page-section">
             <div>
                 <p class="eyebrow">Not just a film. A feeling.</p>
@@ -57,10 +65,27 @@
                 <a class="text-link blue" href="/story">Step inside the story <span aria-hidden="true">&nearr;</span></a>
             </div>
         </section>
-
-        <section class="gallery page-section">
-            <p class="eyebrow">Through the lens</p>
+        <!-- GALLERY -->
+     <section class="titles">
+        <p class="eyebrow">Through the lens</p>
             <h2>Life, one frame at a time.</h2>
+    </section>
+    <section class="gallery">
+            <section class="slideshow" aria-label="Photo slideshow">
+                <button class="side-preview prev" id="prevPreview" aria-label="Go to previous slide"><img alt=""></button>
+                <div class="main-slide" id="mainSlide">
+                    <img id="heroImage" alt="Aerial view of a tropical island" />
+                    <div class="shade"></div>
+                    <div class="caption"><small id="eyebrow">Discover the islands</small><h2 id="slideTitle">Hidden blue paradise</h2></div>
+                    <button class="arrow prev" id="prevBtn" aria-label="Previous slide">&#8249;</button>
+                    <button class="arrow next" id="nextBtn" aria-label="Next slide">&#8250;</button>
+                    <div class="dots" id="dots" aria-label="Choose slide"></div>
+                </div>
+                <button class="side-preview next" id="nextPreview" aria-label="Go to next slide"><img alt=""></button>
+            </section>
+    </section>
+        <!-- <section class="gallery page-section">
+            
             <div class="stills">
                 <figure>
                     <img src="{{ url_for('static', filename='home-city.jpg') }}" alt="A person looking out over a city at sunset">
@@ -75,7 +100,7 @@
                     <figcaption><span>A different kind of hope</span><span>03</span></figcaption>
                 </figure>
             </div>
-        </section>
+        </section> -->
 
         <section class="reflection">
             <p class="eyebrow">At the heart of A Good Life</p>
@@ -104,10 +129,9 @@
                 </article>
             </div>
         </section>
-
         <section class="discoveries page-section">
             <article class="teaser">
-                <img src="{{ url_for('static', filename='home-behind-scenes.jpg') }}" alt="The film crew at work">
+                <img src="{{ url_for('static', filename='images/BTS/shot2.png') }}" alt="The film crew at work">
                 <div>
                     <p class="eyebrow">Beyond the frame</p>
                     <h2>The making of a moment.</h2>
@@ -116,7 +140,7 @@
                 </div>
             </article>
             <article class="teaser reverse">
-                <img src="{{ url_for('static', filename='home-city.jpg') }}" alt="A person overlooking the city at sunset">
+                <img src="{{ url_for('static', filename='images/BTS/team.png') }}" alt="All team members on the set">
                 <div>
                     <p class="eyebrow">The creative team</p>
                     <h2>A story told together.</h2>
@@ -147,5 +171,6 @@
             <span>An independent film.</span>
         </div>
     </footer>
+<script src="{{ url_for('static', filename='script/gallery_script.js') }}" ></script>
 </body>
 </html>

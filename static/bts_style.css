@@ -55,7 +55,7 @@
 .main {
     padding: 2%;
 }
-.main h2 {
+h2 {
     font-size: 58px;
     font-weight: 500;
     color: #113344;
@@ -63,16 +63,10 @@
     margin-bottom: 23px;
     transition: color 0.3s;
 }
-.main:hover h2 {
+h2:hover {
     color: #1B88B0; 
 }
 /* On-set feature section */
-
-h2 {
-  margin: 13px 0 25px;
-  font: 400 clamp(27px, 4.2vw, 30px)/1.2 var(--serif);
-  letter-spacing: -.04em;
-}
 
 .feature-grid {
   display: grid;
@@ -110,7 +104,9 @@ h2 {
   /* font-size: 12px; */
   line-height: 1.8;
 }
-
+.titles{
+    padding-left: 4%;
+}
 /* message */
 .message {
     background: #113344;
