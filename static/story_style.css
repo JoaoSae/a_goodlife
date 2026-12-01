@@ -205,67 +205,8 @@
 
 
 /* gallery */
-.gallery{
-    display: flex;
-    flex-direction: column;
-    gap: 48px;
-    padding: 112px 72px;
-    box-sizing: border-box;
-}
-.gallery-intro{
-    display: flex;
-    flex-direction: column;
-}
-.stills{
-    display: flex;
-    align-items: flex-start;
-    gap: 24px;
-}
-.still{
-    display: flex;
-    flex-direction: column;
-    /* gap: 20px; */
-    flex: 1;
-    margin: 0;
-    img{
-        width: 100%;
-        height: 300px;
-        object-fit: cover;
-    }
-    figcaption{
-        display: flex;
-        justify-content: space-between;
-    }
-    .caption{
-        font-size: 13px;
-        color: #000000;
-    }
-    .frame{
-        font-size: 11px;
-        color: #0000FF;
-    }
-}
-.still.tall img{
-    height: 380px;
-}
-
-.label{
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-.marker{
-    width: 18px;
-    height: 2px;
-    background: #1B88B0;
-}
-.kicker{
-    font-weight: 500;
-    font-size: 11px;
-    line-height: 13px;
-    letter-spacing: 1.6px;
-    text-transform: uppercase;
-    color: #1B88B0;
+/* .titles{
+    padding: 4%;
 }
 h2{
     font-size: clamp(36px, 5vw, 56px);
@@ -276,4 +217,4 @@ h2{
 }
 h2:hover{
     color: #1B88B0;
-}
+} */

@@ -25,17 +25,22 @@ your_project/
     └── story.html
 
 ## TO DO
-- add image gallery/slideshow to bts page and story page
-
+design registration page
+add jacquline profile
+index page (add actors image and description)
 
 
 ## Completed
-<!-- - add questions and answers to faq section on contact page -->
-<!-- - add bio and social links to meet the team page and change name from filmmakers to our team -->
-<!-- - change trailer video with placeholder in trailer page -->
+- add questions and answers to faq section on contact page
+- add bio and social links to meet the team page and change name from filmmakers to our team
+- change trailer video with placeholder in trailer page
+- add image gallery/slideshow to bts page and story page
 
 
 ## DONE
 our team
 trailer
 contact us
+epk
+story
+bts
