@@ -23,7 +23,7 @@
     background: #1B88B0;
 }
 .hero h1 {
-    font-size: clamp(65px, 8vw, 115px);
+    font-size: 62px;
     font-weight: 500;
     line-height: 1;
     color: #113344;
@@ -41,11 +41,12 @@
 
 /* CONTACT SECTION */
 .contact-section {
-    display: grid;
-    grid-template-columns: 1fr 1.3fr;
-    gap: 20%;
-    padding-top: 20px;
-    padding-bottom: 2%;
+    display: flex;
+    justify-content: space-around;
+    gap: 10%;
+    /* padding-top: 20px; */
+    padding: 2%;
+    margin: 20px auto;
 }
 
 h2{
@@ -59,6 +60,7 @@ h2:hover{
 
 .contact-info{
     padding: 4%;
+    width: 60%;
  p {
     line-height: 2;
     max-width: 390px;
@@ -66,11 +68,42 @@ h2:hover{
     /* padding-left: 5%; */
 }
 }
+form{
+    width: fit-content;
+    box-shadow: 8px 8px 2px 8px  #e6f6fc;
+    border-radius: 2%;
+}
+.form{
+    width: 40%;
+    line-height: 2;
+    input{
+        height: 20px;
+        width: 30vw;
+    }
+    textarea{
+        width: 30vw;
+        height: 20vh;
+    }
+    button{
+        background-color: #1B88B0;
+        padding: 2%;
+        width: 50%;
+        border-radius: 10px;
+        border: none;
+        color: white;
+    }
+    .clear{
+        background-color: #e6e6e6;
+        color: #113344;
+        width: 80px;
+    }
+}
 /* FAQ SECTION */
 .faq-section {
     border-top: 1px solid #383530;
     padding-top: 68px;
     padding-bottom: 70px;
+    padding: 2%;
     display: grid;
     grid-template-columns: 1fr 1.3fr;
     gap: 9.5%;
@@ -133,6 +166,7 @@ h2:hover{
     .contact-section,
     .faq-section {
         display: block;
+        margin: 10px auto;
     }
     form{
         padding-left: 5%;
@@ -144,30 +178,4 @@ h2:hover{
 }
 .smsg{
     color: green;
-}
-.form{
-    /* border: 2px solid black; */
-    width: 100%;
-    line-height: 2;
-    input{
-        height: 20px;
-        width: 30vw;
-    }
-    textarea{
-        width: 30vw;
-        height: 20vh;
-    }
-    button{
-        background-color: #1B88B0;
-        padding: 2%;
-        width: 50%;
-        border-radius: 10px;
-        border: none;
-        color: white;
-    }
-    .clear{
-        background-color: #e6e6e6;
-        color: #113344;
-        width: 80px;
-    }
 }
