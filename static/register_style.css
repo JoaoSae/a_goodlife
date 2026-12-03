@@ -1,9 +1,68 @@
 main{
-    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
     .error{
-        color: red;
+        color: #113344;
     }
     .msg{
-        color: green;
+        color: #1B88B0;
     }
+}
+.form{
+    padding: 2%;
+    margin-right: 10%;
+    border-radius: 2%;
+    box-shadow: 8px 8px 2px 8px  #e6f6fc;
+}
+form{
+    line-height: 1.5;
+    input{
+        height: 20px;
+        width: 20vw;
+    }
+    select{
+        height: 20px;
+        width: 20vw;
+    }
+    button{
+        background-color: #1B88B0;
+        padding: 2%;
+        width: 60%;
+        border-radius: 10px;
+        border: none;
+        color: white;
+    }
+    .clear{
+        background-color: #e6e6e6;
+        color: #113344;
+        width: 80px;
+    }
+}
+
+.register-card {
+    width: 60%;
+    padding: 10%;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px #2389a6(20, 50, 65, 0.08);
+}
+.eyebrow {
+    color: #2389a6;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-size: 34px;
+    margin: 15px 0 10px;
+    color: #153746;
+}
+
+.subtitle {
+    color: #7a858b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
 }

@@ -14,7 +14,15 @@
 
 {% block content %}
     <main>
-        <h1>Registration</h1>
+        <div class="register-card">
+        <span class="eyebrow">JOIN OUR COMMUNITY</span>
+        <h1>Create Your Account</h1>
+        <p class="subtitle">
+            Register to become part of the A Good Life community.
+        </p>
+        </div>
+        <div class="form">
+        <h1>Register</h1>
         <p class="error">{{msg}}</p>
         <p class="msg">{{smsg}}</p>
         <form action="/register" method="POST">
@@ -34,10 +42,10 @@
             <input type="password" name="password" id="password"><br>
             <label for="cpassword">Confirm Password</label><br>
             <input type="password" name="cpassword" id="cpassword"><br>
-            <p>Already Registered? <a href="/login">Log In</a></p>
             <br>
             <button type="submit">Sign Up</button>
-            <button type="reset">Clear</button>
+            <button type="reset" class="clear">Clear</button>
         </form>
+        </div>
     </main>
 {% endblock %}
