@@ -1,48 +1,48 @@
 const slides = [
       {
-        image: "static/Stills/DSCF2997.jpg",
-        title: "Hidden blue paradise", eyebrow: "Discover the islands",
-        alt: "Turquoise ocean and tropical coastline"
+        image: "static/images/Stills/DSCF2997.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3143.jpg",
-        title: "A world beneath the waves", eyebrow: "Explore the ocean",
-        alt: "Clear tropical water beside a beach"
+        image: "static/images/Stills/DSCF3143.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3276.jpg",
-        title: "The perfect getaway", eyebrow: "Make memories",
-        alt: "Beautiful tropical beach"
+        image: "static/images/Stills/DSCF3276.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3409.jpg",
-        title: "The perfect getaway", eyebrow: "Make memories",
-        alt: "Beautiful tropical beach"
+        image: "static/images/Stills/DSCF3409.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3508.jpg",
-        title: "The perfect getaway", eyebrow: "Make memories",
-        alt: "Beautiful tropical beach"
+        image: "static/images/Stills/DSCF3508.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3541.jpg",
-        title: "The perfect getaway", eyebrow: "Make memories",
-        alt: "Beautiful tropical beach"
+        image: "static/images/Stills/DSCF3541.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3704.jpg",
-        title: "The perfect getaway", eyebrow: "Make memories",
-        alt: "Beautiful tropical beach"
+        image: "static/images/Stills/DSCF3704.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3768.jpg",
-        title: "The perfect getaway", eyebrow: "Make memories",
-        alt: "Beautiful tropical beach"
+        image: "static/images/Stills/DSCF3768.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       },
       {
-        image: "static/Stills/DSCF3790.jpg",
-        title: "The perfect getaway", eyebrow: "Make memories",
-        alt: "Beautiful tropical beach"
+        image: "static/images/Stills/DSCF3790.jpg",
+        title: "Stills Gallery", eyebrow: "A Good Life",
+        alt: "Stills from film"
       }
     ];
 

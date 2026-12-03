@@ -81,7 +81,7 @@
     font-weight: 400;
     letter-spacing: -2px;
     line-height: 1.15;
-    color: #113344;
+    color: #113344; 
 }
 
 /* Credits list */
@@ -112,7 +112,7 @@
     color: #113344;
 }
 .name {
-    color: #555;
+    color: #1B88B0;
     font-size: 22px;
 }
 .team-link{
@@ -135,6 +135,23 @@ h2{
     align-content: center;
     a{
         color: #1B88B0;
+    }
+}
+@media (max-width:900px) {
+    .credits{
+        display: block;
+    }
+    .credits-heading{
+        position: relative;
+    }
+    .role{
+        font-size: 14px;
+    }
+    .name {
+    font-size: 18px;
+    }
+    .team-link{
+        gap: 30px;
     }
 }
 

@@ -107,6 +107,26 @@ h2:hover {
 .titles{
     padding-left: 4%;
 }
+.grid_gallery{
+    padding: 2%;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 4px;
+  margin-bottom: 2%;
+}
+.column {
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 4px;
+}
+
+.column img {
+  margin-top: 8px;
+  vertical-align: middle;
+  width: 100%;
+}
 /* message */
 .message {
     background: #113344;
@@ -131,7 +151,7 @@ h2:hover {
 
 .message h2 {
     /* font-family: 'Barlow Condensed', sans-serif; */
-    font-size: 55px;
+    font-size: 42px;
     font-weight: 400;
     line-height: 1.35;
     color: #FFFFFF;
@@ -139,4 +159,15 @@ h2:hover {
 
 .message h2 span {
     color: #72C5E2;
+}
+@media (max-width:900px) {
+    .grid_gallery h2{
+        font-size: 30px;
+    }
+    .column {
+        flex: 50%;
+        max-width: 50%;
+        padding: 0 4px;
+    }
+    
 }

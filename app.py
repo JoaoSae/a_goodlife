@@ -1,4 +1,4 @@
-from flask import Flask , render_template, request, send_from_directory, url_for, session
+from flask import Flask , render_template, request, send_from_directory, url_for, session, flash
 import os
 import re
 from flask_sqlalchemy import SQLAlchemy
@@ -26,6 +26,12 @@ class Registration(db.Model):
     profession=db.Column(db.String(30), nullable=False)
     password=db.Column(db.String(30),nullable=False)
 
+#epk download form only email
+class Epk_download(db.Model):
+    __tablename__="epk_download"
+    id=db.Column(db.Integer, primary_key=True)
+    email=db.Column(db.String(50), unique=True)
+
 #regex for name, password and email
 txt=r'^[A-Za-z]{3,}$'
 passs = r'^[A-Z][A-Za-z0-9_$@]{7,19}$'
@@ -43,9 +49,12 @@ def download():
     # Validate email
     if not re.match(mail, email):
         return "Please enter a valid email address.", 400
-
-    # Download file
-    return send_from_directory(FOLDER, "sample.pdf", as_attachment=True, download_name="sample.pdf")
+    else:
+        entry= Epk_download(email=email)
+        db.session.add(entry)
+        db.session.commit()
+        # Download file
+        return send_from_directory(FOLDER, "sample.pdf", as_attachment=True, download_name="sample.pdf")
 @app.route("/epk")
 def epk():
     return render_template("epk.html")
@@ -127,36 +136,37 @@ def register():
     else:
         print("error"), 404
 
-#log in page
-@app.route("/login", methods=["GET","POST"])
-def login():
-    if request.method=="GET":
-        return render_template("login.html")
-    if request.method=="POST":
-        email=request.form.get("email")
-        password=request.form.get("password")
-        #checking user entered values
-        if not email or not password:
-            msg="Please fill empty fields"
-            return render_template("login.html", msg=msg)
-        if not re.fullmatch(mail,email):
-            msg="Enter valid email"
-            return render_template("login.html", msg=msg)
-        if not re.fullmatch(passs, password):
-            msg="Enter valid Password"
-            return render_template("login.html", msg=msg)
-        #Checking values in table 
-        user= Registration.query.filter_by(email=email, password=password).first()
-        #if true login successful
-        if user:
-            session['email']=user.email
-            msg="Login Successful"
-            return render_template("login.html", smsg=msg)
-        #if false invalid details
-        else:
-            msg="Invalid user details"
-            return render_template("login.html",msg=msg)
-    else:
-         print("error"), 404
+# #log in page
+# @app.route("/login", methods=["GET","POST"])
+# def login():
+#     if request.method=="GET":
+#         return render_template("login.html")
+#     if request.method=="POST":
+#         email=request.form.get("email")
+#         password=request.form.get("password")
+#         #checking user entered values
+#         if not email or not password:
+#             msg="Please fill empty fields"
+#             return render_template("login.html", msg=msg)
+#         if not re.fullmatch(mail,email):
+#             msg="Enter valid email"
+#             return render_template("login.html", msg=msg)
+#         if not re.fullmatch(passs, password):
+#             msg="Enter valid Password"
+#             return render_template("login.html", msg=msg)
+#         #Checking values in table 
+#         user= Registration.query.filter_by(email=email, password=password).first()
+#         #if true login successful
+#         if user:
+#             session['email']=user.email
+#             msg="Login Successful"
+#             return render_template("login.html", smsg=msg)
+#         #if false invalid details
+#         else:
+#             msg="Invalid user details"
+#             return render_template("login.html",msg=msg)
+#     else:
+#          print("error"), 404
+
 if __name__=="__main__": 
     app.run(debug=True)

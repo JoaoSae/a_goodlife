@@ -28,6 +28,8 @@ your_project/
 design registration page
 add jacquline profile
 index page (add actors image and description)
+change title and info in gallery
+change headshots of our team page
 
 
 ## Completed

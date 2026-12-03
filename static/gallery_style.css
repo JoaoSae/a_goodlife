@@ -4,7 +4,7 @@
     padding-top: 2%;
   }
   h2 {
-    font-size: 58px;
+    font-size: 42px;
     font-weight: 500;
     color: #113344;
     line-height: 1.1;
@@ -148,8 +148,9 @@
       color: white; text-shadow: 0 2px 12px rgba(0,0,0,.45);
       pointer-events: none;
     }
-    .caption small { display: block; margin-bottom: 5px; letter-spacing: .16em; text-transform: uppercase; font-size: 10px; opacity: .85; }
-    .caption h2 { margin: 0; font-size: clamp(20px, 3vw, 34px); font-weight: 600; }
+    .caption small { display: block; margin-bottom: 5px; letter-spacing: .16em; text-transform: uppercase; font-size: 10px; opacity: .85; 
+    color: #1B88B0;}
+    .caption h2 { margin: 0; color:white; font-size: clamp(20px, 3vw, 34px); font-weight: 600; }
     @media (max-width: 700px) {
       .slideshow { width: calc(100vw - 32px); height: 62vw; min-height: 290px; }
       .side-preview { width: 17%; height: 34%; top: 33%; opacity: .65; }
