@@ -6,6 +6,7 @@
     <title>{% block title %}A Good Life{% endblock %}</title>
     <link rel="stylesheet" href="{{url_for('static', filename='index_style.css') }}">
     <link rel="stylesheet" href="{{url_for('static', filename='gallery_style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     {% block styles %}{% endblock %}
 </head>
 <body>
@@ -100,7 +101,8 @@
     <footer class="site-footer">
         <div class="footer-top">
             <a class="brand" href="/"><img src="{{url_for('static', filename='images/AGoodLife_Logo.png')}}" alt="logo"></a>
-            <p>An ordinary life. An<br>extraordinary journey.</p>
+            <!-- <p>An ordinary life. An<br>extraordinary journey.</p> -->
+
         </div>
         <nav aria-label="Footer navigation">
                 <a href="/">Home</a>
@@ -110,6 +112,8 @@
                 <a href="/bts">Behind the Scenes</a>
                 <a href="/filmmakers">Our Team</a>
                 <a href="/contact">Contact Us</a>
+                <a href="https://www.imdb.com/title/tt52828328/?ref_=ext_shr_lnk"><b>imdb</b></a>
+                <a href="https://letterboxd.com/film/a-good-life-1/cast/"><b>Letterboxd</b></a>
         </nav>
         <div class="footer-bottom">
             <span>&copy; 2026 A Good Life. All rights reserved.</span>
