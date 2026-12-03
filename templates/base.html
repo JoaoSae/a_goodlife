@@ -36,18 +36,6 @@
 
     <main>
         {% block content %}
-        <!-- <section class="hero" aria-labelledby="film-title">
-            <div class="hero-image">
-                <p class="eyebrow hero-label">A story about finding what truly matters</p>
-                <h1 id="film-title">A<br>GOOD<br>LIFE</h1>
-            </div>
-            <div class="hero-copy">
-                <a class="text-link" href="/story">Discover the story <span aria-hidden="true">&nearr;</span></a>
-                <p>Sometimes, the life you're looking<br class="desktop-break"> for is the one you already have.</p>
-                <div class="hero-meta"><span>Dreams / connections / second chances</span><span>Explore the film &darr;</span><span>An independent film</span></div>
-            </div>
-        </section> -->
-
         <!-- teaser -->
         <section class="hero_teaser">
             <video autoplay muted loop id="teaser">
@@ -63,14 +51,6 @@
             </div>
             <h2>Suffocation has become part of a 35-year-old man who feels trapped in what seems to be “a good life”.</h2>
         </section>
-            <!-- <div> 
-                <p class="eyebrow">Not just a film. A feeling.</p>
-                <h2>A little hope. A<br>whole lot of life.</h2>
-            </div>
-            <div class="intro-copy">
-                <p>In a world that never stops asking for more, A Good Life pauses to ask a simpler question: what is enough? An intimate story of dreams, unexpected connections, and the quiet courage it takes to begin again.</p>
-                <a class="text-link blue" href="/story">Step inside the story <span aria-hidden="true">&nearr;</span></a>
-            </div> -->
         <!-- GALLERY -->
      <section class="titles">
         <p class="eyebrow">Through the lens</p>
@@ -90,51 +70,11 @@
                 <button class="side-preview next" id="nextPreview" aria-label="Go to next slide"><img alt=""></button>
             </section>
     </section>
-        <!-- <section class="gallery page-section">
-            
-            <div class="stills">
-                <figure>
-                    <img src="{{ url_for('static', filename='home-city.jpg') }}" alt="A person looking out over a city at sunset">
-                    <figcaption><span>A city full of possibility</span><span>01</span></figcaption>
-                </figure>
-                <figure class="tall">
-                    <img src="{{ url_for('static', filename='home-dreamer.jpg') }}" alt="Two people sharing a moment at a table">
-                    <figcaption><span>The moments in between</span><span>02</span></figcaption>
-                </figure>
-                <figure>
-                    <img src="{{ url_for('static', filename='home-optimist.jpg') }}" alt="A woman standing in a room">
-                    <figcaption><span>A different kind of hope</span><span>03</span></figcaption>
-                </figure>
-            </div>
-        </section> -->
-
         <section class="reflection">
             <p class="eyebrow">At the heart of A Good Life</p>
             <blockquote>&ldquo;Maybe a good life isn't somewhere else.<br>Maybe it's right here.&rdquo;</blockquote>
             <p>A thought from the story</p>
         </section>
-
-        <!-- <section class="characters page-section" id="characters">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">The people in the story</p>
-                    <h2>Familiar faces. Unforgettable lives.</h2>
-                </div>
-                <a class="text-link blue" href="/story">Explore the story <span aria-hidden="true">&nearr;</span></a>
-            </div>
-            <div class="portraits">
-                <article>
-                    <img src="{{ url_for('static', filename='images/BTS/actor.jpg') }}" alt="Two people sitting together at a table">
-                    <h3>The dreamer</h3>
-                    <p>Caught between the life he knows and the future he imagines.</p>
-                </article>
-                <article>
-                    <img src="{{ url_for('static', filename='images/BTS/finale.jpg') }}" alt="A woman in a red shirt">
-                    <h3>The quiet optimist</h3>
-                    <p>A different perspective. A reminder to notice what's already here.</p>
-                </article>
-            </div>
-        </section> -->
         <section class="discoveries page-section">
             <article class="teaser">
                 <img src="{{ url_for('static', filename='images/BTS/shot2.png') }}" alt="The film crew at work">
@@ -157,7 +97,6 @@
         </section>
         {% endblock %}
     </main>
-
     <footer class="site-footer">
         <div class="footer-top">
             <a class="brand" href="/"><img src="{{url_for('static', filename='images/AGoodLife_Logo.png')}}" alt="logo"></a>

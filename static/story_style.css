@@ -60,25 +60,14 @@
 
 .hero h1 {
     /* font-family: 'Playfair Display', serif; */
-    font-size: clamp(48px, 6.2vw, 95px);
+    font-size: 42px;
+    text-align: center;
     font-weight: 400;
     /* letter-spacing: -3px; 
     line-height: 1.2;
     margin-top: 2px; */
 }
 
-.description {
-    display: flex;
-    justify-content: flex-end;
-    /* margin-top: 25px; */
-}
-
-.description p {
-    max-width: 600px;
-    color: #444;
-    font-size: 18px;
-    /* line-height: 1.8; */
-}
 /* IMAGE */
 .image {
     position: relative;
@@ -110,23 +99,6 @@
         line-height: 1.2;
     }
 }
-.card {
-    padding: 2%;
-    margin-left: 2%;
-    /* width: 100%; */
-    text-align: justify;
-}
-.card h2 {
-    font-size: 30px;
-    font-weight: 300;
-    color: #113344;
-    line-height: 1.1;
-    transition: color 0.3s;
-    width: 90%;
-}
-.card:hover h2 {
-    color: #1B88B0;
-}
 .teaser h2{
 font-size: 30px;
     font-weight: 300;
@@ -145,14 +117,15 @@ font-size: 30px;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 65px 20px;
+    padding: 4%;
     margin-bottom: 50px;
+    /* color: #FFFFFF; */
     /* width: 100vw; */
 }
 
 .message .label {
-    color: #E6E6E6;
-    margin-bottom: 30px;
+    color: ;
+    /* margin-bottom: 30px; */
 }
 
 .message .label::before {
@@ -164,6 +137,10 @@ font-size: 30px;
     font-weight: 300;
     line-height: 1.35;
     color: #FFFFFF;
+}
+.message p{
+    width: 60%;
+    color: #E6E6E6;
 }
 
 .message h2 span {
@@ -180,9 +157,6 @@ font-size: 30px;
             width: 100%;
             text-align: justify;
         }
-    }
-    .treatment h2{
-        font-size: 22px;
     }
 h2{
     font-size: 20px;
