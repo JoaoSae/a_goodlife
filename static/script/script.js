@@ -17,14 +17,14 @@ $("#darkMode").click(function(e) {
     })
 })
 
-//ham menu open and close
-$(document).ready(function(){
-    $("#ham_menu").hide();
-    $("#ham").click(function(){
-        $("#ham_menu").slideToggle();
-    })
-})
-//ham menu bar changes from 3 line to x
-function ham(x) {
-  x.classList.toggle("change");
-}
+// //ham menu open and close
+// $(document).ready(function(){
+//     $("#ham_menu").hide();
+//     $("#ham").click(function(){
+//         $("#ham_menu").slideToggle();
+//     })
+// })
+// //ham menu bar changes from 3 line to x
+// function ham(x) {
+//   x.classList.toggle("change");
+// }
