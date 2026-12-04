@@ -95,9 +95,15 @@
     transition: all 0.3s ease;
     img{
         width: 25vw;
-        height: 60vh;
+        height: 70vh;
         /* border-radius: 5px; */
     }
+}
+.card-7 img{
+    height: 60vh;
+}
+.card-8 img{
+    height: 60vh;
 }
 .team-member:hover{
     transform: translateY(-10px);

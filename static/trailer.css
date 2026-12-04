@@ -137,32 +137,9 @@ h2{
         color: #1B88B0;
     }
 }
-.facts{
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    padding: 2%;
-}
-.facts-heading{
-    margin-left: 2%;
-    width: 40%;
-}
-table{
-    margin: 10px;
-    width: 60%;
-    /* border: 2px solid black; */
-      border-collapse: collapse;
-      color: #113344;
-    td{
-        font-size: 18px;
-        padding: 20px;
-        border: 1px solid #dddddd;
-
-    }
-}
-tr:nth-child(even) {
-  background-color: #113344;
-  color: #fff;
+hr{
+    background-color: #113344;
+    height: 2px;
 }
 @media (max-width:900px) {
     .credits{
