@@ -1,4 +1,4 @@
-from flask import Flask , render_template, request, send_from_directory, url_for, session, flash
+from flask import Flask , render_template, request, send_from_directory, url_for, session, flash, redirect
 import os
 import re
 from flask_sqlalchemy import SQLAlchemy
@@ -54,7 +54,7 @@ def download():
         db.session.add(entry)
         db.session.commit()
         # Download file
-        return send_from_directory(FOLDER, "sample.pdf", as_attachment=True, download_name="sample.pdf")
+        return send_from_directory(FOLDER, "A Good Life-EPK.pdf", as_attachment=True, download_name="A Good Life-EPK.pdf")
 @app.route("/epk")
 def epk():
     return render_template("epk.html")
@@ -131,8 +131,7 @@ def register():
             db.session.add(entry)
             db.session.commit()
             msg='Registration Successful'
-            send_from_directory(FOLDER, "sample.pdf", as_attachment=True, download_name="sample.pdf")
-            return render_template("register.html", smsg=msg)
+            return render_template("register.html",smsg=msg)
     else:
         print("error"), 404
 
