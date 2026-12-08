@@ -1,11 +1,27 @@
-from flask import Flask , render_template, request, send_from_directory, url_for, session, flash
+from flask import Flask , render_template, request, send_from_directory
 import os
 import re
 from flask_sqlalchemy import SQLAlchemy
 app=Flask(__name__)
-app.config['SQLALCHEMY_DATABASE_URI']='mysql+pymysql://root@localhost:3306/good_life?charset=utf8'
+
+database_url = os.environ.get('DATABASE_URL')
+
+if not database_url:
+    raise RuntimeError("DATABASE_URL is missing in Render")
+
+# Force SQLAlchemy to use psycopg2
+for prefix in ('postgres://', 'postgresql://', 'postgresql+psycopg://'):
+    if database_url.startswith(prefix):
+        database_url = (
+            'postgresql+psycopg2://' +
+            database_url[len(prefix):]
+        )
+    break
+app.config['SQLALCHEMY_DATABASE_URI'] = os.environ.get('DATABASE_URL')
+app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
+
 db=SQLAlchemy(app)
-app.secret_key = "mykey"
+app.secret_key = os.environ.get("SECRET_KEY", "mykey")
 
 FOLDER = os.path.join(app.root_path, "static")
 
@@ -54,7 +70,7 @@ def download():
         db.session.add(entry)
         db.session.commit()
         # Download file
-        return send_from_directory(FOLDER, "sample.pdf", as_attachment=True, download_name="sample.pdf")
+        return send_from_directory(FOLDER, "A Good Life-EPK.pdf", as_attachment=True, download_name="A Good Life-EPK.pdf")
 @app.route("/epk")
 def epk():
     return render_template("epk.html")
@@ -131,8 +147,7 @@ def register():
             db.session.add(entry)
             db.session.commit()
             msg='Registration Successful'
-            send_from_directory(FOLDER, "sample.pdf", as_attachment=True, download_name="sample.pdf")
-            return render_template("register.html", smsg=msg)
+            return render_template("register.html",smsg=msg)
     else:
         print("error"), 404
 

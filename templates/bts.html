@@ -13,7 +13,7 @@
         <div class="label">
             Behind the scenes
         </div>
-        <h1>Life behind the lens.</h1>
+        <h1>Behind the lens.</h1>
         <div class="description">
             <p>
                 From the first rehearsal to the last light of the day. A look at the craft, collaboration, and moments between takes.
@@ -24,29 +24,49 @@
     <section class="image">
         <img src="{{ url_for('static', filename='images/Stills/DSCF3143.jpg') }}" alt="Actor facing towards boss">
     </section>
-    <div class="main">
-            <div class="label">
-                ON SET
-            </div>
-            <h2>Making the ordinary cinematic.</h2>
-        <div class="feature-grid">
-        <div class="feature">
-            <span class="number">01</span>
-          <h3>Camera &amp; light</h3>
-          <p>Finding a visual language in natural light, intimate frames, and the rhythms of the city.</p>
-        </div>
-        <div class="feature">
-          <span class="number">02</span>
-          <h3>People &amp; performance</h3>
-          <p>Rehearsals, conversations, and the quiet work of making a character feel real.</p>
-        </div>
-        <div class="feature">
-          <span class="number">03</span>
-          <h3>Places &amp; details</h3>
-          <p>Rooftops, local streets, lived-in spaces, and the small details that build a world.</p>
-        </div>
-      </div>
-    </div>
+    <!-- Photo Gallery -->
+            <section class="grid_gallery">
+                <div class="tagline">
+                    <span class="tag-line"></span>
+                    Gallery
+                </div>
+                <h2>
+                    Explore our beautiful collection of Stills, BTS and Scenes.
+                </h2>
+            </section>
+            <section class="row"> 
+                <div class="column">
+                    <img src="{{url_for('static', filename='images/BTS/actor.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/confetti.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/family.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/rehearsing.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/scene.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/script supervisor.jpg')}}" style="width:100%">
+
+                </div>
+                <div class="column">
+                    <img src="{{url_for('static', filename='images/BTS/shot 1.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/shot1.png')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/shot 2.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/the boss bts.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/talking to the actor.jpg')}}" style="width:100%">
+                </div>
+                <div class="column">
+                    <img src="{{url_for('static', filename='images/BTS/talking to the actor 3.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/sound recordist.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/the dog.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/the dog 2.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/slate.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/talking to the boss.jpg')}}" style="width:100%">
+                </div>
+                <div class="column">
+                    <img src="{{url_for('static', filename='images/BTS/shot2.png')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/talking to the actor.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/director.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/DOP.jpg')}}" style="width:100%">
+                    <img src="{{url_for('static', filename='images/BTS/producer, DOP & director.jpg')}}" style="width:100%">
+                </div>
+            </section>
     <!-- GALLERY -->
      <section class="titles">
         <div class="label">
@@ -67,51 +87,7 @@
                 </div>
                 <button class="side-preview next" id="nextPreview" aria-label="Go to next slide"><img alt=""></button>
             </section>
-    </section>
-    <!-- Photo Gallery -->
-            <section class="grid_gallery">
-                <div class="tagline">
-                    <span class="tag-line"></span>
-                    Gallery
-                </div>
-                <h2>
-                    Explore our beautiful collection of Stills, BTS and Scenes.
-                </h2>
-            </section>
-            <section class="row"> 
-                <div class="column">
-                    <img src="{{url_for('static', filename='images/BTS/actor.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF2997.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3143.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3167.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3172.jpg')}}" style="width:100%">
-                </div>
-                <div class="column">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3508.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3541.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3704.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3768.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/DSCF3790.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/Film Still 1.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/scene.jpg')}}" style="width:100%">
-                </div>
-                <div class="column">
-                    <img src="{{url_for('static', filename='images/Stills/Film Still 2.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/Film Still 3.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/Film Still 4.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/Stills/Film Still 5.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/confetti.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/family.jpg')}}" style="width:100%">
-                </div>
-                <div class="column">
-                    <img src="{{url_for('static', filename='images/BTS/shot 1.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/shot2.png')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/shot3.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/shot 2.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/talking to the actor.jpg')}}" style="width:100%">
-                    <img src="{{url_for('static', filename='images/BTS/talking to the actor 2.jpg')}}" style="width:100%">
-                </div>
-            </section> 
+    </section> 
 <!-- CLOSING BANNER -->
     <section class="message">
         <div class="label">

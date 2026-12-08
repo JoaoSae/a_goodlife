@@ -1,46 +1,26 @@
 const slides = [
       {
-        image: "static/images/Stills/DSCF2997.jpg",
+        image: "static/images/Stills/Film Still 1.jpg",
         title: "Stills Gallery", eyebrow: "A Good Life",
         alt: "Stills from film"
       },
       {
-        image: "static/images/Stills/DSCF3143.jpg",
+        image: "static/images/Stills/Film Still 2.jpg",
         title: "Stills Gallery", eyebrow: "A Good Life",
         alt: "Stills from film"
       },
       {
-        image: "static/images/Stills/DSCF3276.jpg",
+        image: "static/images/Stills/Film Still 3.jpg",
         title: "Stills Gallery", eyebrow: "A Good Life",
         alt: "Stills from film"
       },
       {
-        image: "static/images/Stills/DSCF3409.jpg",
+        image: "static/images/Stills/Film Still 4.jpg",
         title: "Stills Gallery", eyebrow: "A Good Life",
         alt: "Stills from film"
       },
       {
-        image: "static/images/Stills/DSCF3508.jpg",
-        title: "Stills Gallery", eyebrow: "A Good Life",
-        alt: "Stills from film"
-      },
-      {
-        image: "static/images/Stills/DSCF3541.jpg",
-        title: "Stills Gallery", eyebrow: "A Good Life",
-        alt: "Stills from film"
-      },
-      {
-        image: "static/images/Stills/DSCF3704.jpg",
-        title: "Stills Gallery", eyebrow: "A Good Life",
-        alt: "Stills from film"
-      },
-      {
-        image: "static/images/Stills/DSCF3768.jpg",
-        title: "Stills Gallery", eyebrow: "A Good Life",
-        alt: "Stills from film"
-      },
-      {
-        image: "static/images/Stills/DSCF3790.jpg",
+        image: "static/images/Stills/Film Still 5.jpg",
         title: "Stills Gallery", eyebrow: "A Good Life",
         alt: "Stills from film"
       }

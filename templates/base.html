@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="*A Good Life Story* is a psychological drama short film about Nil, a 35-year-old man who feels trapped in a life that seems perfect on the outside, questioning what it truly means to have a good life.">
+    <meta name="keywords" content="a good life, short film, psychological drama">
     <title>{% block title %}A Good Life{% endblock %}</title>
+    <link rel="canonical" href="/">
     <link rel="stylesheet" href="{{url_for('static', filename='index_style.css') }}">
     <link rel="stylesheet" href="{{url_for('static', filename='gallery_style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     {% block styles %}{% endblock %}
 </head>
 <body>
@@ -72,7 +76,7 @@
     </section>
         <section class="reflection">
             <p class="eyebrow">At the heart of A Good Life</p>
-            <blockquote>&ldquo;Maybe a good life isn't somewhere else.<br>Maybe it's right here.&rdquo;</blockquote>
+            <blockquote>&ldquo;What for some may be a good life,<br> for others may be in a prison.&rdquo;</blockquote>
             <p>A thought from the story</p>
         </section>
         <section class="discoveries page-section">
@@ -86,12 +90,21 @@
                 </div>
             </article>
             <article class="teaser reverse">
-                <img src="{{ url_for('static', filename='images/BTS/team.png') }}" alt="All team members on the set">
+                <img src="{{ url_for('static', filename='images/BTS/finale 1.jpg') }}" alt="All team members on the set">
                 <div>
                     <p class="eyebrow">The creative team</p>
                     <h2>A story told together.</h2>
                     <p>Meet the creative team bringing the world of A Good Life to the screen.</p>
                     <a class="text-link blue" href="/filmmakers">Meet the filmmakers <span aria-hidden="true">&nearr;</span></a>
+                </div>
+            </article>
+            <article class="teaser">
+                <img src="{{ url_for('static', filename='images/108 wren street.png') }}" alt="108 wren street poster">
+                <div>
+                    <p class="eyebrow">Promotion</p>
+                    <h2>108 Wren Street.</h2>
+                    <p>The past is still in there, Watch now.</p>
+                    <a class="text-link blue" href="https://one08wrenstreet-web.onrender.com/#intake">Go 108 Wren Street <span aria-hidden="true">&nearr;</span></a>
                 </div>
             </article>
         </section>
@@ -100,7 +113,8 @@
     <footer class="site-footer">
         <div class="footer-top">
             <a class="brand" href="/"><img src="{{url_for('static', filename='images/AGoodLife_Logo.png')}}" alt="logo"></a>
-            <p>An ordinary life. An<br>extraordinary journey.</p>
+            <!-- <p>An ordinary life. An<br>extraordinary journey.</p> -->
+
         </div>
         <nav aria-label="Footer navigation">
                 <a href="/">Home</a>
@@ -110,6 +124,8 @@
                 <a href="/bts">Behind the Scenes</a>
                 <a href="/filmmakers">Our Team</a>
                 <a href="/contact">Contact Us</a>
+                <a href="https://www.imdb.com/title/tt52828328/?ref_=ext_shr_lnk"><b>imdb</b></a>
+                <a href="https://letterboxd.com/film/a-good-life-1/cast/"><b>Letterboxd</b></a>
         </nav>
         <div class="footer-bottom">
             <span>&copy; 2026 A Good Life. All rights reserved.</span>

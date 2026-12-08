@@ -50,7 +50,6 @@
 }
 .trailer video {
     width: 95%;
-    margin: 20px auto;
     border-radius: 10px;
 }
 
@@ -136,6 +135,10 @@ h2{
     a{
         color: #1B88B0;
     }
+}
+hr{
+    background-color: #113344;
+    height: 2px;
 }
 @media (max-width:900px) {
     .credits{
